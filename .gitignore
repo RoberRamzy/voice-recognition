@@ -1,0 +1,9 @@
+/venv
+/my_project_data
+*.wav
+*.npy
+*.h
+/speech_data
+/speech_commands_v0.02.tar.gz
+/speech_commands_v0.02
+settings.json
